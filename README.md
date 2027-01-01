@@ -68,6 +68,7 @@ The 7-step process and 14 reference files are the depth layer. For a quick namin
 | `metaphor-mapping.md` | How to explore metaphor territories + starter maps |
 | `cultural-references.md` | When mythology/literature/science references work vs. fail |
 | `brand-architecture.md` | Naming within brand families and product lines |
+| `agent-names.md` | Naming AI agents and agent teams — autonomy, anthropomorphism, trust vocabulary, role callsigns |
 | `availability.md` | Platform checking workflow and domain landscape |
 | `case-studies.md` | Real product name origins and analysis |
 | `evaluation.md` | Scoring rubric, comparison framework, decision checklist |

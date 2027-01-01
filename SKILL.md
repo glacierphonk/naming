@@ -1,6 +1,6 @@
 ---
 name: naming
-description: Name products, SaaS, brands, open source projects, bots, and apps. Use when the user needs to name something, find a brand name, or pick a product name. Metaphor-driven process that produces memorable, meaningful names and avoids AI slop.
+description: Name products, SaaS, brands, open source projects, AI agents and agent teams, bots, and apps. Use when the user needs to name something, find a brand name, or pick a product name. Metaphor-driven process that produces memorable, meaningful names and avoids AI slop.
 allowed-tools: Read, Grep, Glob, Bash(whois *), Bash(curl *), Bash(npm view *), Bash(gh repo view *), WebSearch, WebFetch
 argument-hint: [describe what needs a name]
 ---
@@ -38,6 +38,8 @@ Don't skip this. A naming brief prevents wasted exploration.
 
 **If the product is an open source project**, load [open-source.md](open-source.md) for CLI friendliness, package registry conflicts, GitHub org naming, and community adoption constraints.
 
+**If naming an AI agent, assistant, or multi-agent team**, load [agent-names.md](agent-names.md). It covers the autonomy and anthropomorphism decision, trust vocabulary, role callsigns for agent teams, and agent-specific anti-patterns.
+
 ### Step 2: Metaphor Exploration
 
 Don't brainstorm names yet. Brainstorm **metaphors and conceptual territories**.
@@ -71,6 +73,7 @@ Available references for this step (load individually as relevant):
 - [phonosemantics.md](phonosemantics.md) — **refinement** — use for sound-matching when choosing between candidates that pass the principles
 - [cultural-references.md](cultural-references.md) — when borrowing from mythology, literature, or science
 - [brand-architecture.md](brand-architecture.md) — if naming within a brand family
+- [agent-names.md](agent-names.md) — if naming an AI agent, assistant, or multi-agent team; autonomy, anthropomorphism, trust vocabulary, and role callsigns
 - [language-rules.md](language-rules.md) — when using foreign words or non-English source languages. Covers pronunciation accessibility, cross-language meaning checks, diacritics, transliteration, and the exoticism trap
 - [case-studies.md](case-studies.md) — real product naming examples by technique
 - [languages/INDEX.md](languages/INDEX.md) — if the naming brief targets a non-English language or multilingual audience. Check the index for available locale files, load the relevant one(s), and use its phonosemantic rules, word formation patterns, and cultural conventions instead of the English defaults
@@ -188,6 +191,7 @@ Don't keep pushing weak names forward. Looping back to an earlier step produces 
 | [metaphor-mapping.md](metaphor-mapping.md) | When exploring conceptual territories |
 | [cultural-references.md](cultural-references.md) | When considering mythology, literature, or science references |
 | [brand-architecture.md](brand-architecture.md) | When naming within a product family |
+| [agent-names.md](agent-names.md) | When naming an AI agent, assistant, or multi-agent team — autonomy, anthropomorphism, trust words, role callsigns |
 | [language-rules.md](language-rules.md) | When using foreign words or non-English source languages |
 | [availability.md](availability.md) | When checking platform availability |
 | [case-studies.md](case-studies.md) | When studying real-world naming examples |
